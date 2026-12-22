@@ -1,0 +1,211 @@
+
+/* 1. GENERAL SETTINGS */
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #1e293b;
+    background-color: #f1f5f9;
+}
+
+/* 2. TYPOGRAPHY */
+
+h1,
+h2,
+h3 {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    margin: 0;
+}
+
+h2 {
+    font-size: 1.6rem;
+    color: #1e40af;
+    margin-top: 0;
+}
+
+h3 {
+    font-size: 1.2rem;
+    color: #1e40af;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+/* 3. SKIP LINK */
+
+.skip-link {
+    position: absolute;
+    top: -5rem;
+    left: 1rem;
+    background-color: #ffffff;
+    color: #1e293b;
+    padding: 0.75rem 1rem;
+    z-index: 10;
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
+/* 4. HEADER */
+
+header {
+    background-color: #1e40af;
+    color: #ffffff;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.header-content p {
+    margin-bottom: 0;
+}
+
+/* 5. NAVIGATION */
+
+nav {
+    background-color: #1e3a8a;
+    padding: 1rem;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* 6. MAIN CONTENT */
+
+main {
+    max-width: 70ch;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 0.75rem;
+    overflow-wrap: break-word;
+}
+
+section h2 {
+    border-bottom: 2px solid #1e40af;
+    padding-bottom: 0.5rem;
+}
+
+/* 7. PROJECT CARDS */
+
+.project-card {
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.project-card:last-child {
+    margin-bottom: 0;
+}
+
+/* 8. LINKS AND KEYBOARD FOCUS */
+
+a {
+    color: #1d4ed8;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a:focus-visible {
+    outline: 3px solid #111827;
+    outline-offset: 3px;
+}
+
+nav a:focus-visible {
+    outline-color: #ffffff;
+}
+
+/* 9. FOOTER */
+
+footer {
+    background-color: #172554;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* 10. TABLET AND DESKTOP */
+
+@media (min-width: 768px) {
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-align: left;
+        gap: 2rem;
+        padding: 2rem;
+    }
+
+    nav ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1.5rem;
+    }
+}
+
+/* 11. LARGE SCREENS */
+
+@media (min-width: 1200px) {
+    main {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
+}
+
+/* 12. REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
